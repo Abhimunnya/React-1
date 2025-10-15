@@ -1,0 +1,13 @@
+
+// why react?
+
+=> we can use states which means that once we 
+update the variable, it changes across the 
+page.
+
+=> we can split our app into multiple components and reuse them
+
+
+
+
+// 107. Hooks & state

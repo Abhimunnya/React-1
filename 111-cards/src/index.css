@@ -1,0 +1,88 @@
+/* .card{
+  border: 2px solid black;
+  max-width: 23vw;
+}
+
+.container{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+nav, ul{
+  display: flex;
+  gap: 10px;
+  background-color: bisque;
+  padding: 12px 3px;
+  margin-bottom: 9px;
+  
+}
+
+li{
+  list-style: none;
+} */
+
+
+/* Container styles */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* Card styles */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.card h1 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* Body text */
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  flex-grow: 1;
+  margin-bottom: 12px;
+}
+
+/* Footer / user info */
+.card span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #0077cc;
+  margin-top: auto;
+}
+
+/* Optional: Navbar reset if you have a navbar */
+nav {
+  background: #0077cc;
+  padding: 15px 30px;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
